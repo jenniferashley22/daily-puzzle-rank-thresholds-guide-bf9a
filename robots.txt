@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jenniferashley22.github.io/daily-puzzle-rank-thresholds-guide-bf9a/sitemap.xml
